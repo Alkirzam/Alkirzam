@@ -26,16 +26,16 @@ I studied computer science and artificial intelligence at Liverpool John Moores 
 
 | Project | Technologies |
 |:--------|:-------------|
-| ✈️ Air Traffic Congestion Prediction | Python, DBSCAN, XGBoost, LSTM, Streamlit |
-| 🤖 Housing Association Chatbot | Python, JavaScript, SQL, HTML, CSS |
-| 👁️ Object Detection API | TensorFlow Serving, Flask, Docker |
-| 🏥 Pressure Guard AI | BERT, natural language processing |
-| 🐦 Bird Species Classification | Python, deep learning |
-| 🚗 Road Accident Severity Prediction | Python, machine learning |
-| 📊 Sales Analytics Dashboard | Java, JavaFX, SQL |
-| 🌍 UK Geospatial Visualisation | Processing, Java |
-| 🎫 Event Management System | PHP, SQL, HTML |
-| 🧠 Knowledge-Based Systems | NetLogo, agent-based modelling |
+| ✈️ [Air Traffic Congestion Prediction](https://github.com/Alkirzam/air-traffic-congestion-prediction) | Python, DBSCAN, XGBoost, LSTM, Streamlit |
+| 🤖 [Housing Association Chatbot](https://github.com/Alkirzam/housing-association-chatbot) | Python, JavaScript, SQL, HTML, CSS |
+| 👁️ [Object Detection API](https://github.com/Alkirzam/object-detection-api) | TensorFlow Serving, Flask, Docker |
+| 🏥 [Pressure Guard AI](https://github.com/Alkirzam/pressure-guard-ai) | BERT, natural language processing |
+| 🐦 [Bird Species Classification](https://github.com/Alkirzam/bird-species-classification) | Python, deep learning |
+| 🚗 [Road Accident Severity Prediction](https://github.com/Alkirzam/road-accident-severity-prediction) | Python, machine learning |
+| 📊 [Sales Analytics Dashboard](https://github.com/Alkirzam/sales-analytics-dashboard) | Java, JavaFX, SQL |
+| 🌍 [UK Geospatial Visualisation](https://github.com/Alkirzam/uk-geospatial-visualisation) | Processing, Java |
+| 🎫 [Event Management System](https://github.com/Alkirzam/event-management-system) | PHP, SQL, HTML |
+| 🧠 [Knowledge-Based Systems](https://github.com/Alkirzam/knowledge-based-systems) | NetLogo, agent-based modelling |
 
 ## ✈️ MSc Dissertation
 
